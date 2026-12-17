@@ -4,4 +4,4 @@ export default function handler(_req: any, res: any) {
     status: 'ok',
     env: process.env.MPESA_ENV || 'production',
   });
-
+}
