@@ -1,0 +1,8 @@
+{
+  "name": "XMARKETS / Atherax Pay",
+  "description": "M-Pesa Daraja STK Push payment gateway server and live admin status console for XMARKETS / Atherax Pay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
